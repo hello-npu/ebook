@@ -422,7 +422,7 @@ Computation graph optimization  ████████████████
 2026-10-07 22:21:47,260 INFO [rebel-compiler] Compiled model serialized. Elasped time: 0:00:00
 ```
 
-컴파일 로그를 통해 프롬프트 처리(Prefill)와 토큰 생성(Decode) 단계에 맞춰 각각의 서빙용 아티팩트(`prefill.rbln`, `decoder_batch_4.rbln`)가 생성됨을 확인할 수 있습니다.
+컴파일 로그를 통해 프롬프트 처리(prefill)와 토큰 생성(decode) 단계에 맞춰 각각의 서빙용 아티팩트(`prefill.rbln`, `decoder_batch_4.rbln`)가 생성됨을 확인할 수 있습니다.
 
 ### 7.2 OpenAI 호환 서버 실행
 

@@ -2,7 +2,7 @@
 
 이 장은 비전 모델을 NPU 기반 서비스에 연결한 WAVE 사례를 다룹니다. 컵과 책을 내려놓은 장면을 기록한 뒤 검색하는 실험용 시제품입니다. 모델 실행뿐 아니라 기록 품질, 처리 지연, NPU 카드 에너지를 함께 측정합니다. [1]
 
-발표자료는 [10장 PPT](../assets/13-llm-serving/wave-seminar.pptx)와 [대본·예상 질문](../assets/13-llm-serving/speaker-notes.md)으로 제공합니다. 상세 수치는 [측정값 모음](../assets/13-llm-serving/verified-metrics.json)에서 확인할 수 있습니다. [2]
+발표자료는 [발표 PPT(10쪽)](https://github.com/hello-npu/ebook/blob/main/assets/13-llm-serving/wave-seminar.pptx)와 [대본·예상 질문](https://github.com/hello-npu/ebook/blob/main/assets/13-llm-serving/speaker-notes.md)으로 제공합니다. 상세 수치는 [측정값 모음](https://github.com/hello-npu/ebook/blob/main/assets/13-llm-serving/verified-metrics.json)에서 확인할 수 있습니다. [2]
 
 ## 1. 만들려던 서비스
 
@@ -12,7 +12,7 @@
 
 ![WAVE의 실제 컵 기록 상세 화면](../assets/13-llm-serving/service-cup-detail.png)
 
-*그림 13-1. 컵의 놓기 기록과 이후 집기 안내. 상세 화면 상단 발췌. UI는 직접 제작, 원본 영상은 Wake Inc. [3]*
+*그림 13-1. 컵의 놓기 기록과 이후 집기 안내(상세 화면 상단 발췌). 출처: UI 직접 제작, 원본 영상 [3]*
 
 현재 검색 화면은 기존 공개 영상 32편에서 얻은 놓기 후보 23건과 집기 후보 11건을 사용합니다. 같은 영상·추적 ID 안에서 마지막 놓기만 표시하면 19건입니다. 후보 수는 정답 수가 아닙니다. 서로 다른 영상의 물건 ID는 합치지 않습니다. [1]
 
@@ -45,7 +45,7 @@
 | 공통 CPU 추적 | 원본 영상 시간 기준 10 Hz |
 | 반복 | 조건·버전별 1회 |
 
-환경과 실행 기록은 [실행 근거](../assets/13-llm-serving/execution-evidence.json)에 보관합니다. [1]
+환경과 실행 기록은 [실행 근거](https://github.com/hello-npu/ebook/blob/main/assets/13-llm-serving/execution-evidence.json)에 보관합니다. [1]
 
 평가는 올바른 물건과 행동 종류를 일대일로 대응시킵니다. 시작 추정 시각이 잠정 정답 구간 안에 있으면 엄격 적중입니다. 별도의 허용 평가는 정답 구간을 양쪽으로 0.5초 넓힙니다. 정답 라벨은 보조 도구를 이용한 원본 영상 검토로 작성했습니다. 독립된 사람의 검수는 아직 하지 않았습니다. 추론에는 정답 시각이나 수동 물건 위치를 넣지 않았습니다. [1]
 
@@ -111,6 +111,6 @@ NPU에서 물건과 손의 신경망을 실제 실행했습니다. 그 결과를
 
 ## 참고
 
-1. 최미연, [WAVE 실험 근거와 측정 범위](../assets/13-llm-serving/experiment-evidence.md), 자체 실험 기록, 2026-12-02.
-2. 최미연, [WAVE 검증 수치와 원본 평가 자료](../assets/13-llm-serving/verified-metrics.json), 실제 NPU 예비 측정, 2026-12-02.
+1. 최미연, [WAVE 실험 근거와 측정 범위](https://github.com/hello-npu/ebook/blob/main/assets/13-llm-serving/experiment-evidence.md), 자체 실험 기록, 2026-12-02.
+2. 최미연, [WAVE 검증 수치와 원본 평가 자료](https://github.com/hello-npu/ebook/blob/main/assets/13-llm-serving/verified-metrics.json), 실제 NPU 예비 측정, 2026-12-02.
 3. Wake Inc., [Wake Egocentric 10h sample](https://huggingface.co/datasets/wake-inc/wake-egocentric-10h-sample), Apache License 2.0, 사용 리비전 `a6b6d1fd2a24b23ea6cc8508904c929baa82f3ed`.
